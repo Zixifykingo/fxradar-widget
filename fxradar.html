@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FX Radar Widget</title>
+<style>
+  body {
+    margin: 0;
+    background: #1e222d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  #fxradar-widget {
+    width: 100%;
+  }
+</style>
+</head>
+<body>
+
+<div id="fxradar-widget"></div>
+
+<script src="https://www.fxradar.live/widgets/embed.js"></script>
+<script>
+FXRadarWidget.init({
+  container: 'fxradar-widget',
+  primaryColor: '#3b82f6',
+  secondaryColor: '#1e222d',
+  layout: 'vertical',
+  width: '100%',
+  height: '100%'
+});
+</script>
+
+</body>
+</html>
