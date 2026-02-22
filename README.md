@@ -1,0 +1,1 @@
+# fxradar-widget
